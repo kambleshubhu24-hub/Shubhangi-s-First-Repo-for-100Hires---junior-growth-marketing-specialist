@@ -1,0 +1,16 @@
+100Hires Portfolio Setup Project
+# Overview
+This document shows the setup process completed as part of the portfolio project assignment. The goal was to install few tools and create a GitHub repository and document overall experience.
+Tools installed:
+1. Cursor IDE 2. Claude code extension 3. Codex extension 4.GitHub (created account)
+# Steps completed:
+1. Installed Cursor IDE 2. Added and configured my login via Email 3. Added the extension Claude code for VS.  4. Created a public GitHub repository. 5. Opened that repository in Cursor. 6. Created this README.md file.  7.Committed all changes to Git.  8. Pushed the repository to GitHub. 9. Sent the document to you via mail.
+# Challeneges faced and solutions:
+1. Learning unfamiliar tools: 
+Issue- This was my first time working with Cursor, Claude Code and GitHub. Since I have no prior experience with these tools, I knew the installation and setup process is going to be challenging.   Solution- I followed the instrusctions provided in email and used YouTube tutorials to understand each step. I watched each step and followed it throughly.
+2. Installing and accessing extension in cursor:
+Issue- I was unfamiliar with Cursor's interface and did not know how to locate and install the required extensions.  Solution- Through online tutorials, I learned how to use the Extension panel and discovered useful shortcuts such as Ctrl+Shift+X to quickly access search. Using this shortcut, I successfully installed extension.
+3.Creating and managing GitHub repo:
+Issue- I was unsure how to create a public repository and open it in Cursor  Solution- Through YouTube step-by-step tutorials, I learned how to login into it using my gmail and create a public repository, and learned the basic setup process.
+4. Opening the Repo in Cursor
+Issue- I wasn't able to open it in cursor  Solution- From YouTube I saw how they save repo in text format and open that document in Cursor. 
